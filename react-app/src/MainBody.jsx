@@ -1,3 +1,5 @@
+import Customer from './customer';
+
 function MainBody() {
   return (
     <>
@@ -11,7 +13,10 @@ function MainBody() {
         <li>Redux</li>
       </ul>
       <div className="mb-3">
-        <input type="text" maxLength="10" placeholder="Enter your name" />
+        <h2 className="text-center">Customers</h2>
+        <Customer id={1} name="Rajeev" email="rajeev@example.com" />
+        <Customer id={2} name="Rahul" email="rahul@example.com" />
+        <Customer id={3} name="Abhi" email="abhi@example.com" />
       </div>
     </>
   );
